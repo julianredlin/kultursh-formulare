@@ -1,5 +1,10 @@
 # Änderungsprotokoll Kulturvermittlung SH
 
+## 04.12.2026 – Projektdokumentation und Demo-Video
+
+- `README.md` mit Funktionsübersicht, Versionsstand, Datenschutzhinweisen und Nutzungsanleitung erstellt. Der Video-Walkthrough ist mit einem Einbettungsplatzhalter für die SD-Fassung und einem Verweis auf die Full-HD-Fassung unter GitHub Releases vorbereitet.
+- `.gitignore` um projektweite Regeln für lokale MP4- und WebM-Exporte ergänzt. Die Anwendungsversionen bleiben unverändert.
+
 ## 26.11.2026 – Einheitliche Linien-Icons
 **Portal 1.4.3 · Fahrtkosten 1.12.3 · Honorar 1.6.3 · Verwendungsnachweis 1.2.3 · Prüf-Tool 3.7.3**
 

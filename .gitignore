@@ -18,3 +18,10 @@ CSS-MACOS-ANLEITUNG.md
 # Lokale Referenzvorlagen (nicht Teil der Web-App)
 *.ods
 *.pdf
+
+# Lokale Demoaufnahme
+demo-recorder/
+
+# Lokale Video-Exporte (auch außerhalb des Aufnahmeordners)
+*.mp4
+*.webm
